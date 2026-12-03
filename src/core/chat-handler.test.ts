@@ -85,7 +85,8 @@ describe("handleChat", () => {
     expect(res.status).toBe(200);
     const body = await res.json();
     expect(body).toEqual({
-      answer: "Cześć, tu agent AI Mateusza. Mam doświadczenie z MCP.",
+      // powitanie modelu jest usuwane i zastępowane deterministycznym powitaniem systemu
+      answer: "Cześć, tu agent AI Mateusza – odpowiadam na pytania na podstawie jego CV.\n\nMam doświadczenie z MCP.",
       conversation_id: expect.stringMatching(/^[0-9a-f-]{36}$/),
       model: "claude-haiku-4-5",
       usage: { input_tokens: 100, output_tokens: 20 },

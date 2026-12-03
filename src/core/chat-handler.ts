@@ -3,6 +3,7 @@ import { z } from "zod";
 import { guardRequest, recordUsage, validateQuestion } from "@/lib/security";
 import { answer, getModel } from "./agent";
 import { loadHistory, saveTurn } from "./conversation";
+import { finalizeAnswer } from "./greeting";
 import { apiError } from "./errors";
 
 /** Maksymalny rozmiar ciała żądania (bajty) – pytanie ma ≤ 1000 znaków. */
@@ -32,6 +33,9 @@ export async function runChatTurn(
 ): Promise<ChatTurnResult> {
   const conv = await loadHistory(principalId, conversationId);
   const result = await answer(question, conv.history);
+  if (!result.blocked) {
+    result.text = finalizeAnswer(result.text, question, conv.history.length === 0);
+  }
   // Odpowiedź jest już opłacona — błąd zapisu budżetu nie może jej zgubić.
   await recordUsage(principalId, result.usage).catch((err) =>
     console.error("[chat] recordUsage nie powiodło się:", err instanceof Error ? err.message : "unknown"),

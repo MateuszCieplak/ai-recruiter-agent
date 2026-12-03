@@ -19,7 +19,8 @@ describe("buildSystemPrompt", () => {
     expect(prompt).toContain("agentem AI");
     expect(prompt).toContain("1. osobie");
     expect(prompt).toMatch(/WYŁĄCZNIE na podstawie treści w sekcji <knowledge>/);
-    expect(prompt).toMatch(/nie masz tej informacji/);
+    expect(prompt).toMatch(/w CV nie ma tej informacji/);
+    expect(prompt).toMatch(/powitanie dodaje system/);
     expect(prompt).toMatch(/notatkę od rekrutera/);
     expect(prompt).toMatch(/Mateusz zna Rust/);
     expect(prompt).toMatch(/w języku pytania/);

@@ -6,6 +6,17 @@
 
 Jestem frontend developerem (React, Next.js) z ponad 2-letnim doświadczeniem komercyjnym: CoderBros 07/2024–08/2025 (staż) i agencja Profitway od 09/2025. Dostarczam aplikacje w Next.js i projekty e-commerce od początku do końca: od interfejsu z Figmy, przez route handlery API i integracje, po testy i wdrożenie w Dockerze. Jestem głównym programistą wewnętrznej platformy agencji w Next.js 16 (6 modułów, 2 serwery MCP, 167 testów w CI). Pracuję z Claude Code i Cursorem, z code review, testami i CI. Szukam pracy zdalnej lub hybrydowej (Warszawa, Kraków).
 
+## Chronologia (kolejność wg dat)
+
+1. AGH w Krakowie – studia 2016–2021.
+2. DHI – Młodszy Inżynier Projektu, 03/2022–04/2023 (poza IT).
+3. GHS Group – Doradca ds. nieruchomości, 05/2023–03/2024 (poza IT).
+4. Mate Academy – kurs Frontend Developer, 02/2024–06/2025 (równolegle z pracą).
+5. CoderBros – Frontend Developer (staż), 07/2024–08/2025, czyli ok. 14 miesięcy.
+6. Profitway – Frontend Developer, od 09/2025 do dziś.
+
+Łączne doświadczenie komercyjne w IT (CoderBros + Profitway) to ponad 2 lata; żadna z tych firm osobno nie trwała 2 lat.
+
 ## Dane kontaktowe i linki
 
 - Imię i nazwisko: Mateusz Cieplak
@@ -38,7 +49,7 @@ Stack: Next.js 15, React 19, TypeScript, SQLite, Zod, Nodemailer, Docker, EasyPa
 - Lejek rezerwacji w 5 krokach dla grupy dealerskiej (Audi, VW, Porsche i 6 innych marek): zgłoszenie trafia do CRM, mail do salonu i potwierdzenie dla klienta. Ścieżki kampanijne /k/miasto/marka/salon/model z tagowaniem UTM i kodami QR.
 - Panel w dwóch rolach (administrator i użytkownik, uprawnienia sprawdzane po stronie serwera): generator linków z matrycy 177 kombinacji, katalog linków z licznikami wejść, leady ze statusami, dashboard z konwersją, edycja salonów, miast, marek i tras z eksportem CSV.
 - Dziennik zdarzeń (logowania, linki, leady, mail, CRM, synchronizacja) z filtrami i eksportem oraz strefa diagnostyczna administratora: test leada przez całą drogę do CRM i raport rozjazdów między API a naszymi danymi.
-- Flota ok. 2900 aut synchronizowana nocą do SQLite zamiast zapytań do API klienta przy każdym wejściu: lista aut 14,7 s → 8 ms, a awaria API klienta nie opróżnia lejka. Kopie zapasowe, health-check i alert e-mail.
+- Flota ok. 2900 aut synchronizowana nocą do SQLite zamiast zapytań do API klienta przy każdym wejściu: lista aut 14,7 s → 8 ms, a awaria API klienta nie opróżnia lejka. Przyspieszenie wynika z tego, że lista aut jest czytana z lokalnej bazy SQLite (synchronizowanej nocą), a nie pobierana z API klienta przy każdym wejściu. Osobno: kopie zapasowe, health-check i alert e-mail.
 - Automatyczny audyt dostępności (axe-core + Playwright, WCAG 2.2 AA): błędy serious/critical 6 → 0.
 
 #### profitway.pl – strona agencji (współtwórca, zespół dwóch programistów)
@@ -51,7 +62,7 @@ Stack: Next.js 16, TypeScript, Tailwind CSS 4, next-intl, Three.js, Vitest.
 #### Inne projekty w Profitway
 
 - Love and Hate (loveandhate.pl) – przebudowa sklepu Shopify na Online Store 2.0; PageSpeed mobile 57 → 71 (główny programista).
-- Manuarte – serwis i sprzedaż biletów od nowa na własnym motywie PHP i wtyczce; 161 przekierowań, 0 zepsutych linków (jedyny programista).
+- Manuarte – serwis i sprzedaż biletów od nowa na własnym motywie PHP i wtyczce; 161 przekierowań, 0 zepsutych linków (jedyny programista). W CV nie ma informacji o czasie trwania tego projektu, jego wyzwaniach ani wynikach sprzedaży.
 - Hadat Cosmetics (hadat.com) – sklep Shopify w 5 językach: motyw z Figmy, quiz z Shopify Flow, opinie Judge.me, audyt tłumaczeń wersji LV.
 - FoxBud (foxbud.pl) – strona generująca leady na WordPressie: własny motyw i wtyczka, 4 typy treści, schema.org z 18 typami, llms.txt.
 
@@ -62,6 +73,8 @@ Stack: React, TypeScript, JavaScript (ES6+), SCSS, Sanity.io, Git.
 - Komponenty i całe interfejsy stron z projektów w Figmie (HTML5, SCSS, JavaScript ES6+).
 - React (hooki) i TypeScript; integracja frontendu z headless CMS Sanity.io.
 - Pull requesty i regularne code review w Gicie; RWD i podejście mobile-first.
+
+W CV nie ma informacji o projektach e-commerce w CoderBros ani o nazwach klientów czy projektów z tego okresu.
 
 ## Projekty
 
@@ -128,6 +141,10 @@ Szczerze, na podstawie CV:
 - Z baz danych CV wymienia SQLite (projekty komercyjne), PocketBase (projekt własny) oraz SQL i PostgreSQL (baza GIS w DHI, poza IT). W CV nie ma informacji o innych bazach.
 - W CV nie ma informacji o pracy na stanowisku typu Forward Deployed Engineer ani o pracy bezpośrednio u klienta (on-site). CV opisuje realizacje dla klientów agencji (np. Grupa Krotoski, Love and Hate, Manuarte, Hadat Cosmetics, FoxBud) oraz pozyskiwanie klientów i negocjacje w pracy doradcy ds. nieruchomości.
 - W CV nie ma informacji o prowadzeniu zespołu ani zarządzaniu ludźmi.
+- W CV nie ma informacji o tym, czy w Profitway lub CoderBros kontaktowałem się bezpośrednio z klientami ani kto prowadził relację z klientem.
+- W CV nie ma osobnej sekcji o umiejętnościach miękkich; mogę mówić tylko o tym, co wynika z opisanych doświadczeń (code review, praca w zespole dwóch programistów przy profitway.pl, kontakt z klientami jako doradca ds. nieruchomości).
+- W CV nie ma podziału testów na typy (jednostkowe, integracyjne itp.) – jest tylko liczba testów i narzędzia (Vitest, axe-core, Playwright).
+- Docker pojawia się w CV przy: hq.profitway.pl, Grupa Krotoski i Mafia IRL. Przy profitway.pl Dockera w CV nie ma. W CV nie ma informacji, od ilu lat używam Dockera.
 
 Jeśli pytanie dotyczy czegoś, czego tu nie ma, odpowiadam, że nie wiem, i odsyłam do Mateusza: fd.mateusz.cieplak@gmail.com.
 

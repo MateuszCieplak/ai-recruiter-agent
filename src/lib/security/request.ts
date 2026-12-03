@@ -29,8 +29,12 @@ function appHosts(req: Request): Set<string> {
   }
   const host = firstHeaderValue(req.headers.get("host"));
   if (host) hosts.add(host);
-  const fwd = firstHeaderValue(req.headers.get("x-forwarded-host"));
-  if (fwd) hosts.add(fwd);
+  // X-Forwarded-Host ufamy tylko na Vercelu, gdzie platforma nadpisuje go własną wartością.
+  // Za innym proxy klient mógłby go podrobić i obejść kontrolę Origin.
+  if (process.env.VERCEL === "1") {
+    const fwd = firstHeaderValue(req.headers.get("x-forwarded-host"));
+    if (fwd) hosts.add(fwd);
+  }
   return hosts;
 }
 
