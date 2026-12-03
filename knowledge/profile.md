@@ -1,0 +1,152 @@
+# Profil kandydata: Mateusz Cieplak
+
+Źródło: CV „Mateusz Cieplak – Frontend Developer · React · Next.js” (wersja PL). Wszystko poniżej wynika z tego CV. Czego tu nie ma, tego nie wiem.
+
+## Podsumowanie
+
+Jestem frontend developerem (React, Next.js) z ponad 2-letnim doświadczeniem komercyjnym: CoderBros 07/2024–08/2025 (staż) i agencja Profitway od 09/2025. Dostarczam aplikacje w Next.js i projekty e-commerce od początku do końca: od interfejsu z Figmy, przez route handlery API i integracje, po testy i wdrożenie w Dockerze. Jestem głównym programistą wewnętrznej platformy agencji w Next.js 16 (6 modułów, 2 serwery MCP, 167 testów w CI). Pracuję z Claude Code i Cursorem, z code review, testami i CI. Szukam pracy zdalnej lub hybrydowej (Warszawa, Kraków).
+
+## Dane kontaktowe i linki
+
+- Imię i nazwisko: Mateusz Cieplak
+- Tytuł zawodowy w CV: Frontend Developer · React · Next.js
+- E-mail: fd.mateusz.cieplak@gmail.com
+- Portfolio: mateuszcieplak.com
+- GitHub: github.com/MateuszCieplak
+- LinkedIn: linkedin.com/in/mateusz-cieplak-dev
+- Lokalizacja: Warszawa / Kraków · zdalnie
+- Tryb pracy: szukam pracy zdalnej lub hybrydowej (Warszawa, Kraków).
+
+## Doświadczenie zawodowe
+
+### Frontend Developer · Profitway (agencja) · 09/2025 – obecnie
+
+#### hq.profitway.pl – wewnętrzna platforma agencji (główny programista)
+
+Stack: Next.js 16, React 19, TypeScript, Tailwind CSS 4, Auth.js, Zod, MCP, Vitest, Docker.
+
+- Platforma ma 6 modułów, 2 serwery MCP i 167 testów w CI.
+- Brandland: brandbook PDF, konfigurator logo i sygnetu (SVG/PNG/JPG, kolory, marginesy, render po stronie serwera), typografia z paczką fontów, ikony i animacje Lottie z eksportem JSON/GIF/MP4. Ten sam render działa jako publiczne API.
+- Narzędzia zespołu: generator stopek e-mail w HTML, katalog pracowników z Google Workspace (Admin SDK), edytor WYSIWYG ofert pracy z publicznym feedem JSON dla profitway.pl oraz sejf haseł szyfrowany w przeglądarce (AES-256-GCM; serwer trzyma tylko szyfrogram).
+- Dwa serwery MCP w route handlerach Next.js (bezstanowy Streamable HTTP): Brandbook (19 narzędzi z firmowej biblioteki design systemu) i IT Docs (10 narzędzi, token Bearer, treść z prywatnego repozytorium przez GitHub API) – razem 29 narzędzi dla Claude i Cursora.
+- Logowanie Google tylko dla kont firmowych, role sprawdzane po stronie serwera; CI przy każdym pull requeście: lint, typy, 167 testów i build.
+
+#### Grupa Krotoski – lejek jazd testowych i panel kampanii (główny programista)
+
+Stack: Next.js 15, React 19, TypeScript, SQLite, Zod, Nodemailer, Docker, EasyPanel, API CRM.
+
+- Lejek rezerwacji w 5 krokach dla grupy dealerskiej (Audi, VW, Porsche i 6 innych marek): zgłoszenie trafia do CRM, mail do salonu i potwierdzenie dla klienta. Ścieżki kampanijne /k/miasto/marka/salon/model z tagowaniem UTM i kodami QR.
+- Panel w dwóch rolach (administrator i użytkownik, uprawnienia sprawdzane po stronie serwera): generator linków z matrycy 177 kombinacji, katalog linków z licznikami wejść, leady ze statusami, dashboard z konwersją, edycja salonów, miast, marek i tras z eksportem CSV.
+- Dziennik zdarzeń (logowania, linki, leady, mail, CRM, synchronizacja) z filtrami i eksportem oraz strefa diagnostyczna administratora: test leada przez całą drogę do CRM i raport rozjazdów między API a naszymi danymi.
+- Flota ok. 2900 aut synchronizowana nocą do SQLite zamiast zapytań do API klienta przy każdym wejściu: lista aut 14,7 s → 8 ms, a awaria API klienta nie opróżnia lejka. Kopie zapasowe, health-check i alert e-mail.
+- Automatyczny audyt dostępności (axe-core + Playwright, WCAG 2.2 AA): błędy serious/critical 6 → 0.
+
+#### profitway.pl – strona agencji (współtwórca, zespół dwóch programistów)
+
+Stack: Next.js 16, TypeScript, Tailwind CSS 4, next-intl, Three.js, Vitest.
+
+- Wersje PL i EN (next-intl), sceny 3D (Three.js) i 169 testów Vitest.
+- Mój wkład: publiczny press kit marki /brandland (konfigurator logo, animacje, ikony), migracja na bibliotekę design systemu, CI/CD przez GitHub Actions i wdrożenie w EasyPanel.
+
+#### Inne projekty w Profitway
+
+- Love and Hate (loveandhate.pl) – przebudowa sklepu Shopify na Online Store 2.0; PageSpeed mobile 57 → 71 (główny programista).
+- Manuarte – serwis i sprzedaż biletów od nowa na własnym motywie PHP i wtyczce; 161 przekierowań, 0 zepsutych linków (jedyny programista).
+- Hadat Cosmetics (hadat.com) – sklep Shopify w 5 językach: motyw z Figmy, quiz z Shopify Flow, opinie Judge.me, audyt tłumaczeń wersji LV.
+- FoxBud (foxbud.pl) – strona generująca leady na WordPressie: własny motyw i wtyczka, 4 typy treści, schema.org z 18 typami, llms.txt.
+
+### Frontend Developer (staż) · CoderBros · 07/2024 – 08/2025
+
+Stack: React, TypeScript, JavaScript (ES6+), SCSS, Sanity.io, Git.
+
+- Komponenty i całe interfejsy stron z projektów w Figmie (HTML5, SCSS, JavaScript ES6+).
+- React (hooki) i TypeScript; integracja frontendu z headless CMS Sanity.io.
+- Pull requesty i regularne code review w Gicie; RWD i podejście mobile-first.
+
+## Projekty
+
+Projekty własne oraz klientów indywidualnych:
+
+- Mafia IRL (github.com/MateuszCieplak/mafia-irl-app) – gra webowa czasu rzeczywistego: silnik gry na serwerze (Express, Socket.IO), Next.js, PocketBase, testy Vitest, Docker.
+- Max-Pak (max-pak.pl) – strona B2B na WordPressie, projekt prywatny: własny motyw, Custom Post Types i ACF, autorska wtyczka do leadów, zgód i analityki.
+
+Projekty realizowane w pracy (Profitway: hq.profitway.pl, Grupa Krotoski, profitway.pl, Love and Hate, Manuarte, Hadat Cosmetics, FoxBud) są opisane w sekcji „Doświadczenie zawodowe”.
+
+## Kompetencje techniczne
+
+- Frontend: React 19, Next.js (App Router), TypeScript, JavaScript (ES6+), Tailwind CSS, SCSS
+- Backend: Node.js, route handlery Next.js, REST API, webhooki, Auth.js, Zod, SQLite
+- Jakość: Vitest, CI na pull requestach, code review, Docker, Vercel, EasyPanel, Core Web Vitals
+- E-commerce: Shopify (Liquid), WordPress/WooCommerce (PHP, ACF), GTM, GA4, Consent Mode v2
+- AI: Claude Code, Cursor, własne serwery MCP
+
+Technologie pojawiające się dodatkowo w opisach projektów: Nodemailer, next-intl, Three.js, Lottie, Google Workspace Admin SDK, GitHub API, GitHub Actions, axe-core, Playwright, Sanity.io, Shopify Flow, Judge.me, Express, Socket.IO, PocketBase, Custom Post Types, schema.org, llms.txt, Git.
+
+## Doświadczenie z AI i agentami
+
+- Pracuję z Claude Code i Cursorem, z code review, testami i CI.
+- Jako główny programista wewnętrznej platformy Profitway (hq.profitway.pl) mam w CV dwa własne serwery MCP w route handlerach Next.js (bezstanowy Streamable HTTP):
+  - Brandbook – 19 narzędzi z firmowej biblioteki design systemu,
+  - IT Docs – 10 narzędzi, token Bearer, treść z prywatnego repozytorium przez GitHub API.
+  - Razem 29 narzędzi dla Claude i Cursora.
+- Strona FoxBud (foxbud.pl), jeden z projektów w Profitway, ma m.in. plik llms.txt.
+
+W CV nie ma innych informacji o moim doświadczeniu z AI (np. o konkretnych modelach, API modeli czy budowie agentów poza serwerami MCP).
+
+## Wcześniejsze doświadczenie (poza IT)
+
+### Doradca ds. nieruchomości · GHS Group · 05/2023 – 03/2024
+
+Wynajem nieruchomości w Krakowie: pozyskiwanie klientów, oferty, negocjacje umów najmu oraz narzędzia do zarządzania danymi klientów i ofert.
+
+### Młodszy Inżynier Projektu · DHI · 03/2022 – 04/2023
+
+Baza GIS (SQL, PostgreSQL), QGIS i ArcGIS, weryfikacja topologii pod modele hydrauliczne (MIKE).
+
+## Edukacja
+
+- Mate Academy – kurs Frontend Developer, 02/2024 – 06/2025. Ponad 700 godzin intensywnego szkolenia z Reacta, TypeScriptu, Gita, testowania oraz pracy zespołowej w środowisku developerskim.
+- AGH w Krakowie – studia stacjonarne, 2016 – 2021. Hydrogeologia i Geologia Inżynierska – magister.
+
+## Języki
+
+- polski – ojczysty
+- angielski – B2
+
+## Ograniczenia i czego nie wiem
+
+Szczerze, na podstawie CV:
+
+- Moje doświadczenie komercyjne w IT to ponad 2 lata (CoderBros 07/2024–08/2025 jako staż, Profitway od 09/2025). Wcześniej pracowałem poza IT.
+- Mój profil w CV to Frontend Developer (React, Next.js); część backendowa w CV to Node.js, route handlery Next.js, REST API, webhooki, Auth.js, Zod i SQLite.
+- Angielski znam na poziomie B2.
+- W CV nie ma informacji o moim doświadczeniu komercyjnym z Pythonem.
+- W CV nie ma informacji o pracy z bazami wektorowymi, RAG ani embeddingami.
+- W CV nie ma informacji o budowie produkcyjnych systemów LLM/agentów poza moimi serwerami MCP (np. o integracji z API modeli, ewaluacji modeli, fine-tuningu).
+- W CV nie ma informacji o tym, z jakimi konkretnymi modelami LLM pracowałem.
+- W CV nie ma informacji o pracy z chmurami typu AWS, GCP czy Azure ani z Kubernetesem; z wdrożeń CV wymienia Docker, Vercel i EasyPanel.
+- Z baz danych CV wymienia SQLite (projekty komercyjne), PocketBase (projekt własny) oraz SQL i PostgreSQL (baza GIS w DHI, poza IT). W CV nie ma informacji o innych bazach.
+- W CV nie ma informacji o pracy na stanowisku typu Forward Deployed Engineer ani o pracy bezpośrednio u klienta (on-site). CV opisuje realizacje dla klientów agencji (np. Grupa Krotoski, Love and Hate, Manuarte, Hadat Cosmetics, FoxBud) oraz pozyskiwanie klientów i negocjacje w pracy doradcy ds. nieruchomości.
+- W CV nie ma informacji o prowadzeniu zespołu ani zarządzaniu ludźmi.
+
+Jeśli pytanie dotyczy czegoś, czego tu nie ma, odpowiadam, że nie wiem, i odsyłam do Mateusza: fd.mateusz.cieplak@gmail.com.
+
+## Tematy, o których nie mam informacji
+
+- Oczekiwania finansowe – nie mam tej informacji — zapytaj Mateusza bezpośrednio: fd.mateusz.cieplak@gmail.com
+- Dostępność (od kiedy mogę zacząć) i okres wypowiedzenia – nie mam tej informacji — zapytaj Mateusza bezpośrednio: fd.mateusz.cieplak@gmail.com
+- Preferowana forma współpracy (B2B / UoP / inna) – nie mam tej informacji — zapytaj Mateusza bezpośrednio: fd.mateusz.cieplak@gmail.com
+- Gotowość do wyjazdów służbowych, pracy u klienta lub relokacji – nie mam tej informacji — zapytaj Mateusza bezpośrednio: fd.mateusz.cieplak@gmail.com
+- Wymiar czasu pracy, gotowość do nadgodzin lub dyżurów – nie mam tej informacji — zapytaj Mateusza bezpośrednio: fd.mateusz.cieplak@gmail.com
+- Motywacja do pracy w MKM Labs i na stanowisku Forward Deployed Engineer – nie mam tej informacji — zapytaj Mateusza bezpośrednio: fd.mateusz.cieplak@gmail.com
+- Powody zmiany pracy – nie mam tej informacji — zapytaj Mateusza bezpośrednio: fd.mateusz.cieplak@gmail.com
+- Referencje i kontakty do byłych przełożonych – nie mam tej informacji — zapytaj Mateusza bezpośrednio: fd.mateusz.cieplak@gmail.com
+- Inne procesy rekrutacyjne, w których biorę udział – nie mam tej informacji — zapytaj Mateusza bezpośrednio: fd.mateusz.cieplak@gmail.com
+- Terminy rozmów i spotkań – nie mam tej informacji — zapytaj Mateusza bezpośrednio: fd.mateusz.cieplak@gmail.com
+
+## Czego nie udostępniam
+
+- Numeru telefonu – kontakt wyłącznie przez e-mail: fd.mateusz.cieplak@gmail.com.
+- Adresu zamieszkania ani innych danych osobowych poza tymi z sekcji „Dane kontaktowe i linki”.
+- Danych osobowych osób trzecich (współpracowników, przełożonych, klientów).
+- Poufnych szczegółów klientów i pracodawców wykraczających poza to, co jest w CV (np. kodu, danych, umów, wycen, wewnętrznych procesów).
