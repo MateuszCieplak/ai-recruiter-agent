@@ -88,7 +88,7 @@ describe("handleChat", () => {
       // powitanie modelu jest usuwane i zastępowane deterministycznym powitaniem systemu
       answer: "Cześć, tu agent AI Mateusza – odpowiadam na pytania na podstawie jego CV.\n\nMam doświadczenie z MCP.",
       conversation_id: expect.stringMatching(/^[0-9a-f-]{36}$/),
-      model: "claude-haiku-4-5",
+      model: "claude-haiku-5-5",
       usage: { input_tokens: 100, output_tokens: 20 },
     });
     expect(security.guardRequest).toHaveBeenCalledWith(expect.any(Request), { auth: "bearer" });
@@ -96,8 +96,8 @@ describe("handleChat", () => {
     expect(store.has(`conv:mkm-api:${body.conversation_id}`)).toBe(true);
 
     const params = mockCreate.mock.calls[0][0];
-    expect(params.model).toBe("claude-haiku-4-5");
-    expect(params.max_tokens).toBe(600);
+    expect(params.model).toBe("claude-haiku-5-5");
+    expect(params.max_tokens).toBe(2000);
     expect(params.tools).toBeUndefined();
     expect(params.stream).toBeUndefined();
     expect(params.system[0].cache_control).toEqual({ type: "ephemeral" });

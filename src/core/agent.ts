@@ -10,9 +10,11 @@ export type AgentAnswer = {
   blocked: boolean;
 };
 
-export const DEFAULT_MODEL = "claude-haiku-4-5";
-const DEFAULT_MAX_OUTPUT_TOKENS = 600;
-const REQUEST_TIMEOUT_MS = 25_000;
+export const DEFAULT_MODEL = "claude-haiku-5-5";
+// Haiku 5.5 ma domyślnie włączone myślenie (adaptive) – jego tokeny liczą się do max_tokens,
+// więc limit musi zostawić miejsce na myślenie i odpowiedź. Długość odpowiedzi steruje prompt.
+const DEFAULT_MAX_OUTPUT_TOKENS = 2000;
+const REQUEST_TIMEOUT_MS = 40_000;
 
 const BLOCKED_TEXT =
   "Nie mogę udzielić tej odpowiedzi. Zadaj proszę inne pytanie dotyczące mojej kandydatury. / " +

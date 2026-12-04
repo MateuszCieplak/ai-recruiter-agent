@@ -1,6 +1,6 @@
 # Profil kandydata: Mateusz Cieplak
 
-Źródło: CV „Mateusz Cieplak – Frontend Developer · React · Next.js” (wersja PL). Wszystko poniżej wynika z tego CV. Czego tu nie ma, tego nie wiem.
+Źródło: CV „Mateusz Cieplak – Frontend Developer · React · Next.js” (wersja PL) oraz odpowiedzi Mateusza na pytania rekrutacyjne (grudzień 2026, sekcje „Dostępność i warunki współpracy”, „Doświadczenia i przykłady” i „Zainteresowania”). Czego tu nie ma, tego nie wiem.
 
 ## Podsumowanie
 
@@ -26,7 +26,18 @@ Jestem frontend developerem (React, Next.js) z ponad 2-letnim doświadczeniem ko
 - GitHub: github.com/MateuszCieplak
 - LinkedIn: linkedin.com/in/mateusz-cieplak-dev
 - Lokalizacja: Warszawa / Kraków · zdalnie
-- Tryb pracy: szukam pracy zdalnej lub hybrydowej (Warszawa, Kraków).
+- Tryb pracy: szukam pracy zdalnej lub hybrydowej (Warszawa, Kraków); mogę też wyjeżdżać do klienta i pracować u niego na miejscu (szczegóły niżej).
+
+## Dostępność i warunki współpracy
+
+- Dostępność: mogę zacząć od zaraz. Agencja Profitway się przebranżawia i przechodzę tam z pełnego etatu na rozliczenie godzinowe, więc nie obowiązuje mnie okres wypowiedzenia.
+- Dlaczego zmieniam pracę: w Profitway przechodzę z pełnego etatu na stawkę godzinową i staję się bardziej freelancerem niż pracownikiem na etacie – to skutek przebranżowienia agencji. Szukam stałej, pełnoetatowej współpracy.
+- Forma współpracy: UoP albo B2B. Innych form wolałbym nie wybierać, ale jestem otwarty na propozycję pracodawcy.
+- Praca z klientem: jestem gotowy pracować bezpośrednio z klientem i nie mam z tym problemu.
+- Wyjazdy: mogę wyjeżdżać do klienta i pracować u niego na miejscu, najlepiej w Polsce. Na jednorazowe wyjazdy zagraniczne też jestem otwarty.
+- Relokacja: wolałbym się nie relokować.
+- Presja czasu, nadgodziny, dyżury: praca pod presją czasu nie jest dla mnie problemem. Mogę robić nadgodziny – w Profitway wielokrotnie zostawałem dłużej, żeby dowieźć projekt. Dyżury też wchodzą w grę.
+- Inne procesy rekrutacyjne: mam otwarte inne procesy rekrutacyjne; decyzji spodziewam się w ciągu ok. dwóch tygodni od początku grudnia 2026, czyli mniej więcej do połowy grudnia. (Nie podaję, ile ich jest ani z jakimi firmami.)
 
 ## Doświadczenie zawodowe
 
@@ -104,7 +115,9 @@ Technologie pojawiające się dodatkowo w opisach projektów: Nodemailer, next-i
   - Razem 29 narzędzi dla Claude i Cursora.
 - Strona FoxBud (foxbud.pl), jeden z projektów w Profitway, ma m.in. plik llms.txt.
 
-W CV nie ma innych informacji o moim doświadczeniu z AI (np. o konkretnych modelach, API modeli czy budowie agentów poza serwerami MCP).
+- Modele LLM, z którymi pracowałem jako narzędziami: Claude (głównie Claude Code), w mniejszym stopniu GPT i Gemini.
+- Integracja modelu w kodzie produkcyjnym: ten agent rekrutacyjny, z którym rozmawiasz, to mój projekt – Next.js na Vercelu, Claude API (Anthropic), Upstash Redis, REST API i serwer MCP, z uwierzytelnianiem tokenami, limitami zapytań i kosztów oraz ochroną przed prompt injection. Kod jest publiczny: github.com/MateuszCieplak/ai-recruiter-agent. Poza tym agentem i serwerami MCP nie integrowałem modeli LLM w kodzie produkcyjnym.
+- Nie mam doświadczenia z RAG, embeddingami, bazami wektorowymi, ewaluacją modeli ani frameworkami agentowymi (np. LangChain, LangGraph).
 
 ## Wcześniejsze doświadczenie (poza IT)
 
@@ -124,7 +137,19 @@ Baza GIS (SQL, PostgreSQL), QGIS i ArcGIS, weryfikacja topologii pod modele hydr
 ## Języki
 
 - polski – ojczysty
-- angielski – B2
+- angielski – B2. W praktyce dobrze sobie radzę: jestem w stanie prowadzić po angielsku rozmowę lub spotkanie z klientem i przygotować dokumentację.
+
+## Doświadczenia i przykłady
+
+- Najtrudniejsza sytuacja / porażka: na początku pracy w Profitway strona klienta przestała odpowiadać. Założyłem, że problem leży w samej stronie, i zacząłem w niej szukać przyczyny. Potem zauważyłem, że nie działa większość stron na naszym serwerze – powodem była nieopłacona usługa serwera. Przywróciłem poprzednie ustawienia strony, a po opłaceniu serwera wszystko wróciło do normy. Wniosek: przy awarii najpierw sprawdzam jej zakres (jedna strona czy cała infrastruktura), zanim zacznę zmieniać kod. Większych porażek w projektach nie miałem.
+- Szybka nauka: przychodząc do Profitway, nie znałem ani WordPressa, ani Shopify – musiałem szybko nauczyć się obu platform w trakcie pracy przy projektach klientów. W Next.js nauczyłem się m.in. podpinać serwer pocztowy pod stronę i konfigurować wysyłkę e-maili.
+- Kod i demo do pokazania: publiczne repozytoria na GitHubie (github.com/MateuszCieplak), m.in. Mafia IRL oraz ten agent rekrutacyjny (github.com/MateuszCieplak/ai-recruiter-agent). Kodu projektów klientów i wewnętrznej platformy Profitway nie mogę udostępnić, ale mogę o nich opowiedzieć.
+
+## Zainteresowania
+
+- Boks – trenuję rekreacyjnie.
+- Gry komputerowe i świat gier.
+- W wolnym czasie tworzę własne aplikacje, dostępne na moim GitHubie – np. Mafia IRL (gra webowa czasu rzeczywistego) i ten agent rekrutacyjny.
 
 ## Ograniczenia i czego nie wiem
 
@@ -133,11 +158,10 @@ Szczerze, na podstawie CV:
 - Moje doświadczenie komercyjne w IT to ponad 2 lata (CoderBros 07/2024–08/2025 jako staż, Profitway od 09/2025). Wcześniej pracowałem poza IT.
 - Mój profil w CV to Frontend Developer (React, Next.js); część backendowa w CV to Node.js, route handlery Next.js, REST API, webhooki, Auth.js, Zod i SQLite.
 - Angielski znam na poziomie B2.
-- W CV nie ma informacji o moim doświadczeniu komercyjnym z Pythonem.
-- W CV nie ma informacji o pracy z bazami wektorowymi, RAG ani embeddingami.
-- W CV nie ma informacji o budowie produkcyjnych systemów LLM/agentów poza moimi serwerami MCP (np. o integracji z API modeli, ewaluacji modeli, fine-tuningu).
-- W CV nie ma informacji o tym, z jakimi konkretnymi modelami LLM pracowałem.
-- W CV nie ma informacji o pracy z chmurami typu AWS, GCP czy Azure ani z Kubernetesem; z wdrożeń CV wymienia Docker, Vercel i EasyPanel.
+- Nie mam doświadczenia z Pythonem w ścisłym sensie – gdy pracuję z kodem w Pythonie, wspieram się AI.
+- Nie mam doświadczenia z bazami wektorowymi, RAG, embeddingami, ewaluacją i fine-tuningiem modeli ani frameworkami agentowymi.
+- Model LLM w kodzie produkcyjnym zintegrowałem w tym agencie rekrutacyjnym (Claude API); poza nim i serwerami MCP nie budowałem produkcyjnych systemów LLM/agentów.
+- Nie pracowałem z chmurami typu AWS, GCP czy Azure ani z Kubernetesem; wdrażam przez Docker, Vercel i EasyPanel.
 - Z baz danych CV wymienia SQLite (projekty komercyjne), PocketBase (projekt własny) oraz SQL i PostgreSQL (baza GIS w DHI, poza IT). W CV nie ma informacji o innych bazach.
 - W CV nie ma informacji o pracy na stanowisku typu Forward Deployed Engineer ani o pracy bezpośrednio u klienta (on-site). CV opisuje realizacje dla klientów agencji (np. Grupa Krotoski, Love and Hate, Manuarte, Hadat Cosmetics, FoxBud) oraz pozyskiwanie klientów i negocjacje w pracy doradcy ds. nieruchomości.
 - W CV nie ma informacji o prowadzeniu zespołu ani zarządzaniu ludźmi.
@@ -151,14 +175,10 @@ Jeśli pytanie dotyczy czegoś, czego tu nie ma, odpowiadam, że nie wiem, i ods
 ## Tematy, o których nie mam informacji
 
 - Oczekiwania finansowe – nie mam tej informacji — zapytaj Mateusza bezpośrednio: fd.mateusz.cieplak@gmail.com
-- Dostępność (od kiedy mogę zacząć) i okres wypowiedzenia – nie mam tej informacji — zapytaj Mateusza bezpośrednio: fd.mateusz.cieplak@gmail.com
-- Preferowana forma współpracy (B2B / UoP / inna) – nie mam tej informacji — zapytaj Mateusza bezpośrednio: fd.mateusz.cieplak@gmail.com
-- Gotowość do wyjazdów służbowych, pracy u klienta lub relokacji – nie mam tej informacji — zapytaj Mateusza bezpośrednio: fd.mateusz.cieplak@gmail.com
-- Wymiar czasu pracy, gotowość do nadgodzin lub dyżurów – nie mam tej informacji — zapytaj Mateusza bezpośrednio: fd.mateusz.cieplak@gmail.com
 - Motywacja do pracy w MKM Labs i na stanowisku Forward Deployed Engineer – nie mam tej informacji — zapytaj Mateusza bezpośrednio: fd.mateusz.cieplak@gmail.com
-- Powody zmiany pracy – nie mam tej informacji — zapytaj Mateusza bezpośrednio: fd.mateusz.cieplak@gmail.com
+- Preferowany tryb i tempo pracy (poza tym, co opisano w „Dostępność i warunki współpracy”) – nie mam tej informacji — zapytaj Mateusza bezpośrednio: fd.mateusz.cieplak@gmail.com
 - Referencje i kontakty do byłych przełożonych – nie mam tej informacji — zapytaj Mateusza bezpośrednio: fd.mateusz.cieplak@gmail.com
-- Inne procesy rekrutacyjne, w których biorę udział – nie mam tej informacji — zapytaj Mateusza bezpośrednio: fd.mateusz.cieplak@gmail.com
+- Szczegóły innych procesów rekrutacyjnych (liczba, nazwy firm) – tego nie udostępniam.
 - Terminy rozmów i spotkań – nie mam tej informacji — zapytaj Mateusza bezpośrednio: fd.mateusz.cieplak@gmail.com
 
 ## Czego nie udostępniam
