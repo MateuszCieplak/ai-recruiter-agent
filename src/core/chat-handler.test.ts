@@ -116,6 +116,8 @@ describe("handleChat", () => {
       { role: "user", content: "Pytanie 1" },
       { role: "assistant", content: first.answer },
       { role: "user", content: "Pytanie 2" },
+      // przypomnienie języka bieżącego pytania (Haiku 5.5 obsługuje role: "system" w rozmowie)
+      { role: "system", content: "Odpowiedz po polsku, w 1. osobie." },
     ]);
   });
 

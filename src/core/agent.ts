@@ -2,6 +2,7 @@ import Anthropic from "@anthropic-ai/sdk";
 import { filterOutput, getCanary } from "@/lib/security";
 import { getKnowledge } from "./knowledge";
 import { buildSystemPrompt } from "./prompt";
+import { detectLanguage } from "./greeting";
 
 export type Turn = { role: "user" | "assistant"; content: string };
 export type AgentAnswer = {
@@ -32,6 +33,11 @@ function getMaxOutputTokens(): number {
   return Number.isFinite(n) && n > 0 && n <= 4096 ? n : DEFAULT_MAX_OUTPUT_TOKENS;
 }
 
+/** Modele obsługujące wiadomości `role: "system"` w środku rozmowy (starsze zwracają 400). */
+function supportsMidConversationSystem(model: string): boolean {
+  return /haiku-5|sonnet-5-5|opus-5|opus-4-8|fable|mythos/.test(model);
+}
+
 let client: Anthropic | null = null;
 function getClient(): Anthropic {
   // Klucz z ANTHROPIC_API_KEY (domyślne zachowanie SDK).
@@ -57,6 +63,12 @@ export async function answer(question: string, history: Turn[]): Promise<AgentAn
     ...history.map((t) => ({ role: t.role, content: t.content })),
     { role: "user", content: question },
   ];
+  // W dalszych turach model potrafi trzymać się języka wcześniejszej rozmowy – przypominamy
+  // język bieżącego pytania wiadomością systemową w środku rozmowy (nie psuje cache promptu).
+  if (history.length > 0 && supportsMidConversationSystem(getModel())) {
+    const lang = detectLanguage(question) === "en" ? "po angielsku" : "po polsku";
+    messages.push({ role: "system", content: `Odpowiedz ${lang}, w 1. osobie.` } as unknown as Anthropic.MessageParam);
+  }
 
   // Bez streamingu i bez narzędzi. Sampling (temperature) pomijamy: SDK 1.16 wysyła
   // anthropic-version 2026-10-21, w której temperature/top_p/top_k zwracają 400.

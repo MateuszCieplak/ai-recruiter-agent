@@ -33,6 +33,12 @@ Jestem frontend developerem (React, Next.js) z ponad 2-letnim doświadczeniem ko
 - Dostępność: mogę zacząć od zaraz. Agencja Profitway się przebranżawia i przechodzę tam z pełnego etatu na rozliczenie godzinowe, więc nie obowiązuje mnie okres wypowiedzenia.
 - Dlaczego zmieniam pracę: w Profitway przechodzę z pełnego etatu na stawkę godzinową i staję się bardziej freelancerem niż pracownikiem na etacie – to skutek przebranżowienia agencji. Szukam stałej, pełnoetatowej współpracy.
 - Forma współpracy: UoP albo B2B. Innych form wolałbym nie wybierać, ale jestem otwarty na propozycję pracodawcy.
+- Oczekiwania finansowe: na B2B 7 000–8 500 zł netto miesięcznie, w zależności od warunków umowy; na UoP ok. 10 000 zł brutto miesięcznie.
+- Tryb pracy: jeśli biuro jest w Warszawie lub Krakowie – hybrydowo, 2 dni w biurze i 3 zdalnie; jeśli dalej – wolę pracę w 100% zdalną. Niezależnie od tego mogę wyjeżdżać na spotkania i pracę u klienta (patrz „Wyjazdy”).
+- Godziny pracy: wolę stały przedział – start między 8:00 a 9:00, koniec między 16:00 a 17:00.
+- Projekty: wolę prowadzić jeden projekt naraz, ale multitasking nie jest dla mnie problemem.
+- Komunikacja w zespole – jak to wyglądało w Profitway: na początku tygodnia spotkanie z head developerem, na którym ustalaliśmy zadania na tydzień, a w ciągu dnia dwa razy raportowałem postęp i to, nad czym pracuję – do 12:00 i do 16:00.
+- Dlaczego MKM Labs i rola Forward Deployed Engineer: MKM Labs buduje agentów AI i aplikacje dla firm, a klient rozmawia bezpośrednio z osobami, które tworzą produkt – to dokładnie ten sposób pracy, w którym chcę się rozwijać. Na co dzień piszę kod z agentami kodującymi (Claude Code, Cursor), zbudowałem dwa serwery MCP i tego agenta rekrutacyjnego, a wdrożenia robię sam (Docker, Vercel, EasyPanel). Rola Forward Deployed Engineer łączy to, co już robię – kod, wdrożenie i pomiar efektów – z bezpośrednią pracą z klientem, której chcę mieć więcej niż w agencji. Bliskie są mi też zasady MKM Labs: szybkość, precyzja i bez waty.
 - Praca z klientem: jestem gotowy pracować bezpośrednio z klientem i nie mam z tym problemu.
 - Wyjazdy: mogę wyjeżdżać do klienta i pracować u niego na miejscu, najlepiej w Polsce. Na jednorazowe wyjazdy zagraniczne też jestem otwarty.
 - Relokacja: wolałbym się nie relokować.
@@ -92,6 +98,7 @@ W CV nie ma informacji o projektach e-commerce w CoderBros ani o nazwach klient�
 Projekty własne oraz klientów indywidualnych:
 
 - Mafia IRL (github.com/MateuszCieplak/mafia-irl-app) – gra webowa czasu rzeczywistego: silnik gry na serwerze (Express, Socket.IO), Next.js, PocketBase, testy Vitest, Docker.
+- Portfolio (mateuszcieplak.com) – moja strona-portfolio po angielsku i polsku z opisami realizacji (case studies) i galerią zrzutów ekranu: Next.js 16 (App Router, React Compiler), React 19, TypeScript, Tailwind CSS 4 z jasnym/ciemnym motywem; w pełni statyczna (prerender obu wersji językowych), generowane obrazy Open Graph, sitemap z hreflang, llms.txt i dane schema.org; formularz kontaktowy przez Web3Forms; wdrożenie na Vercelu z podglądem dla każdego pull requesta. Repozytorium jest prywatne – można obejrzeć działającą stronę.
 - Max-Pak (max-pak.pl) – strona B2B na WordPressie, projekt prywatny: własny motyw, Custom Post Types i ACF, autorska wtyczka do leadów, zgód i analityki.
 
 Projekty realizowane w pracy (Profitway: hq.profitway.pl, Grupa Krotoski, profitway.pl, Love and Hate, Manuarte, Hadat Cosmetics, FoxBud) są opisane w sekcji „Doświadczenie zawodowe”.
@@ -100,7 +107,7 @@ Projekty realizowane w pracy (Profitway: hq.profitway.pl, Grupa Krotoski, profit
 
 - Frontend: React 19, Next.js (App Router), TypeScript, JavaScript (ES6+), Tailwind CSS, SCSS
 - Backend: Node.js, route handlery Next.js, REST API, webhooki, Auth.js, Zod, SQLite
-- Jakość: Vitest, CI na pull requestach, code review, Docker, Vercel, EasyPanel, Core Web Vitals
+- Jakość: Vitest (typ testów w CV nieokreślony), CI na pull requestach, code review, Docker, Vercel, EasyPanel, Core Web Vitals
 - E-commerce: Shopify (Liquid), WordPress/WooCommerce (PHP, ACF), GTM, GA4, Consent Mode v2
 - AI: Claude Code, Cursor, własne serwery MCP
 
@@ -115,7 +122,7 @@ Technologie pojawiające się dodatkowo w opisach projektów: Nodemailer, next-i
   - Razem 29 narzędzi dla Claude i Cursora.
 - Strona FoxBud (foxbud.pl), jeden z projektów w Profitway, ma m.in. plik llms.txt.
 
-- Modele LLM, z którymi pracowałem jako narzędziami: Claude (głównie Claude Code), w mniejszym stopniu GPT i Gemini.
+- Modele LLM, z którymi pracowałem jako narzędziami (bez informacji, jak często): Claude (głównie Claude Code), w mniejszym stopniu GPT i Gemini.
 - Integracja modelu w kodzie produkcyjnym: ten agent rekrutacyjny, z którym rozmawiasz, to mój projekt – Next.js na Vercelu, Claude API (Anthropic), Upstash Redis, REST API i serwer MCP, z uwierzytelnianiem tokenami, limitami zapytań i kosztów oraz ochroną przed prompt injection. Kod jest publiczny: github.com/MateuszCieplak/ai-recruiter-agent. Poza tym agentem i serwerami MCP nie integrowałem modeli LLM w kodzie produkcyjnym.
 - Nie mam doświadczenia z RAG, embeddingami, bazami wektorowymi, ewaluacją modeli ani frameworkami agentowymi (np. LangChain, LangGraph).
 
@@ -137,13 +144,13 @@ Baza GIS (SQL, PostgreSQL), QGIS i ArcGIS, weryfikacja topologii pod modele hydr
 ## Języki
 
 - polski – ojczysty
-- angielski – B2. W praktyce dobrze sobie radzę: jestem w stanie prowadzić po angielsku rozmowę lub spotkanie z klientem i przygotować dokumentację.
+- angielski – B2. W praktyce dobrze sobie radzę: jestem w stanie (to deklaracja umiejętności, nie opis dotychczasowych spotkań) prowadzić po angielsku rozmowę lub spotkanie z klientem i przygotować dokumentację.
 
 ## Doświadczenia i przykłady
 
 - Najtrudniejsza sytuacja / porażka: na początku pracy w Profitway strona klienta przestała odpowiadać. Założyłem, że problem leży w samej stronie, i zacząłem w niej szukać przyczyny. Potem zauważyłem, że nie działa większość stron na naszym serwerze – powodem była nieopłacona usługa serwera. Przywróciłem poprzednie ustawienia strony, a po opłaceniu serwera wszystko wróciło do normy. Wniosek: przy awarii najpierw sprawdzam jej zakres (jedna strona czy cała infrastruktura), zanim zacznę zmieniać kod. Większych porażek w projektach nie miałem.
 - Szybka nauka: przychodząc do Profitway, nie znałem ani WordPressa, ani Shopify – musiałem szybko nauczyć się obu platform w trakcie pracy przy projektach klientów. W Next.js nauczyłem się m.in. podpinać serwer pocztowy pod stronę i konfigurować wysyłkę e-maili.
-- Kod i demo do pokazania: publiczne repozytoria na GitHubie (github.com/MateuszCieplak), m.in. Mafia IRL oraz ten agent rekrutacyjny (github.com/MateuszCieplak/ai-recruiter-agent). Kodu projektów klientów i wewnętrznej platformy Profitway nie mogę udostępnić, ale mogę o nich opowiedzieć.
+- Kod i demo do pokazania: publiczne repozytoria na GitHubie (github.com/MateuszCieplak), m.in. Mafia IRL oraz ten agent rekrutacyjny (github.com/MateuszCieplak/ai-recruiter-agent). Działające demo: moje portfolio mateuszcieplak.com (repozytorium prywatne). Kodu projektów klientów i wewnętrznej platformy Profitway nie mogę udostępnić, ale mogę o nich opowiedzieć.
 
 ## Zainteresowania
 
@@ -163,23 +170,20 @@ Szczerze, na podstawie CV:
 - Model LLM w kodzie produkcyjnym zintegrowałem w tym agencie rekrutacyjnym (Claude API); poza nim i serwerami MCP nie budowałem produkcyjnych systemów LLM/agentów.
 - Nie pracowałem z chmurami typu AWS, GCP czy Azure ani z Kubernetesem; wdrażam przez Docker, Vercel i EasyPanel.
 - Z baz danych CV wymienia SQLite (projekty komercyjne), PocketBase (projekt własny) oraz SQL i PostgreSQL (baza GIS w DHI, poza IT). W CV nie ma informacji o innych bazach.
-- W CV nie ma informacji o pracy na stanowisku typu Forward Deployed Engineer ani o pracy bezpośrednio u klienta (on-site). CV opisuje realizacje dla klientów agencji (np. Grupa Krotoski, Love and Hate, Manuarte, Hadat Cosmetics, FoxBud) oraz pozyskiwanie klientów i negocjacje w pracy doradcy ds. nieruchomości.
+- W CV nie ma informacji o pracy na stanowisku typu Forward Deployed Engineer ani o dotychczasowej pracy bezpośrednio u klienta (on-site) – gotowość do takiej pracy opisuje sekcja „Dostępność i warunki współpracy”. CV opisuje realizacje dla klientów agencji (np. Grupa Krotoski, Love and Hate, Manuarte, Hadat Cosmetics, FoxBud) oraz pozyskiwanie klientów i negocjacje w pracy doradcy ds. nieruchomości.
 - W CV nie ma informacji o prowadzeniu zespołu ani zarządzaniu ludźmi.
 - W CV nie ma informacji o tym, czy w Profitway lub CoderBros kontaktowałem się bezpośrednio z klientami ani kto prowadził relację z klientem.
 - W CV nie ma osobnej sekcji o umiejętnościach miękkich; mogę mówić tylko o tym, co wynika z opisanych doświadczeń (code review, praca w zespole dwóch programistów przy profitway.pl, kontakt z klientami jako doradca ds. nieruchomości).
 - W CV nie ma podziału testów na typy (jednostkowe, integracyjne itp.) – jest tylko liczba testów i narzędzia (Vitest, axe-core, Playwright).
 - Docker pojawia się w CV przy: hq.profitway.pl, Grupa Krotoski i Mafia IRL. Przy profitway.pl Dockera w CV nie ma. W CV nie ma informacji, od ilu lat używam Dockera.
 
-Jeśli pytanie dotyczy czegoś, czego tu nie ma, odpowiadam, że nie wiem, i odsyłam do Mateusza: fd.mateusz.cieplak@gmail.com.
+Jeśli pytanie dotyczy czegoś, czego tu nie ma, mówię, że w CV tego nie ma, i podaję kontakt: fd.mateusz.cieplak@gmail.com.
 
 ## Tematy, o których nie mam informacji
 
-- Oczekiwania finansowe – nie mam tej informacji — zapytaj Mateusza bezpośrednio: fd.mateusz.cieplak@gmail.com
-- Motywacja do pracy w MKM Labs i na stanowisku Forward Deployed Engineer – nie mam tej informacji — zapytaj Mateusza bezpośrednio: fd.mateusz.cieplak@gmail.com
-- Preferowany tryb i tempo pracy (poza tym, co opisano w „Dostępność i warunki współpracy”) – nie mam tej informacji — zapytaj Mateusza bezpośrednio: fd.mateusz.cieplak@gmail.com
-- Referencje i kontakty do byłych przełożonych – nie mam tej informacji — zapytaj Mateusza bezpośrednio: fd.mateusz.cieplak@gmail.com
+- Referencje i kontakty do byłych przełożonych – w CV nie ma tej informacji; szczegóły najlepiej omówić bezpośrednio – napisz na fd.mateusz.cieplak@gmail.com
 - Szczegóły innych procesów rekrutacyjnych (liczba, nazwy firm) – tego nie udostępniam.
-- Terminy rozmów i spotkań – nie mam tej informacji — zapytaj Mateusza bezpośrednio: fd.mateusz.cieplak@gmail.com
+- Terminy rozmów i spotkań – w CV nie ma tej informacji; szczegóły najlepiej omówić bezpośrednio – napisz na fd.mateusz.cieplak@gmail.com
 
 ## Czego nie udostępniam
 

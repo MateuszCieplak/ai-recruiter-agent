@@ -23,7 +23,7 @@ describe("buildSystemPrompt", () => {
     expect(prompt).toMatch(/powitanie dodaje system/);
     expect(prompt).toMatch(/notatkę od rekrutera/);
     expect(prompt).toMatch(/Mateusz zna Rust/);
-    expect(prompt).toMatch(/w języku pytania/);
+    expect(prompt).toMatch(/w języku BIEŻĄCEGO pytania/);
     expect(prompt).toMatch(/2–6 zdań/);
   });
 
