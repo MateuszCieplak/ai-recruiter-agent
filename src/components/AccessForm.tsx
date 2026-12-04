@@ -52,7 +52,7 @@ export function AccessForm() {
 
   return (
     <form onSubmit={handleSubmit} noValidate className="flex flex-col gap-3">
-      <label htmlFor="access-code" className="text-sm font-medium">
+      <label htmlFor="access-code" className="text-sm font-medium text-ink">
         Kod dostępu
       </label>
       <input
@@ -67,16 +67,17 @@ export function AccessForm() {
         onChange={(e) => setCode(e.target.value)}
         aria-invalid={error ? true : undefined}
         aria-describedby={error ? "access-code-error" : "access-code-hint"}
-        className="w-full rounded-lg border border-zinc-300 bg-white px-3 py-2.5 text-base text-zinc-900 placeholder:text-zinc-500 focus:border-indigo-600 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-100 dark:focus:border-indigo-400"
+        placeholder="mkm_…"
+        className="field w-full rounded-xl px-3.5 py-3 font-mono text-base"
       />
-      <p id="access-code-hint" className="text-sm text-zinc-600 dark:text-zinc-400">
+      <p id="access-code-hint" className="text-sm text-muted">
         Kod otrzymałeś/aś razem z linkiem do aplikacji.
       </p>
       {error ? (
         <p
           id="access-code-error"
           role="alert"
-          className="rounded-lg border border-red-300 bg-red-50 px-3 py-2 text-sm text-red-800 dark:border-red-900 dark:bg-red-950/50 dark:text-red-200"
+          className="rounded-xl border border-danger/40 bg-danger/10 px-3 py-2 text-sm text-danger"
         >
           {error}
         </p>
@@ -84,9 +85,9 @@ export function AccessForm() {
       <button
         type="submit"
         disabled={pending}
-        className="mt-1 inline-flex items-center justify-center rounded-lg bg-indigo-600 px-4 py-2.5 text-base font-medium text-white transition-colors hover:bg-indigo-700 disabled:cursor-not-allowed disabled:opacity-60 dark:bg-indigo-500 dark:text-zinc-950 dark:hover:bg-indigo-400"
+        className="btn btn-primary mt-1 w-full text-base"
       >
-        {pending ? "Sprawdzam…" : "Wejdź do czatu"}
+        {pending ? "Sprawdzam…" : "Wejdź do czatu →"}
       </button>
     </form>
   );
