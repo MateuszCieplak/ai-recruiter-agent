@@ -33,7 +33,7 @@ Jestem frontend developerem (React, Next.js) z ponad 2-letnim doświadczeniem ko
 - Dostępność: mogę zacząć od zaraz. Agencja Profitway się przebranżawia i przechodzę tam z pełnego etatu na rozliczenie godzinowe, więc nie obowiązuje mnie okres wypowiedzenia.
 - Dlaczego zmieniam pracę: w Profitway przechodzę z pełnego etatu na stawkę godzinową i staję się bardziej freelancerem niż pracownikiem na etacie – to skutek przebranżowienia agencji. Szukam stałej, pełnoetatowej współpracy.
 - Forma współpracy: UoP albo B2B. Innych form wolałbym nie wybierać, ale jestem otwarty na propozycję pracodawcy.
-- Oczekiwania finansowe: na B2B 7 000–8 500 zł miesięcznie „na rękę” (po podatku i składkach), w zależności od warunków umowy – kwota na fakturze będzie odpowiednio wyższa i zależy od formy opodatkowania; na UoP ok. 10 000 zł brutto miesięcznie.
+- Oczekiwania finansowe: na B2B 7 000–8 500 zł miesięcznie „na rękę” (po podatku i składkach), w zależności od warunków umowy – kwota na fakturze będzie odpowiednio wyższa i zależy od formy opodatkowania; na UoP ok. 10 000 zł brutto miesięcznie. Jestem otwarty na negocjacje.
 - Tryb pracy: jeśli biuro jest w Warszawie lub Krakowie – hybrydowo, 2 dni w biurze i 3 zdalnie; jeśli dalej – wolę pracę w 100% zdalną. Niezależnie od tego mogę wyjeżdżać na spotkania i pracę u klienta (patrz „Wyjazdy”).
 - Godziny pracy: wolę stały przedział – start między 8:00 a 9:00, koniec między 16:00 a 17:00.
 - Projekty: wolę prowadzić jeden projekt naraz, ale multitasking nie jest dla mnie problemem.
