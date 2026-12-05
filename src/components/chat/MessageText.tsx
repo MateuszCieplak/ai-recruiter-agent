@@ -1,8 +1,10 @@
 import type { ReactNode } from "react";
+import { tokenizeInline, type InlineToken } from "./links";
 
 // Bezpieczne renderowanie odpowiedzi modelu: wyłącznie elementy React z tekstem
 // (React sam escapuje treść). Żadnego dangerouslySetInnerHTML ani parsera HTML.
-// Obsługujemy tylko: akapity, nowe linie, proste listy (-, *, •, 1.) i **pogrubienie**.
+// Obsługujemy tylko: akapity, nowe linie, proste listy (-, *, •, 1.), **pogrubienie** i linki
+// z listy zaufanych adresów (patrz links.ts) – obce adresy zostają zwykłym tekstem.
 
 type Block =
   | { kind: "p"; lines: string[] }
@@ -41,12 +43,29 @@ function parseBlocks(text: string): Block[] {
   return blocks.filter((b) => (b.kind === "p" ? b.lines.length > 0 : b.items.length > 0));
 }
 
+function renderTokens(tokens: InlineToken[], keyPrefix = ""): ReactNode[] {
+  return tokens.map((t, i) => {
+    const key = `${keyPrefix}${i}`;
+    if (t.type === "bold") return <strong key={key}>{renderTokens(t.tokens, `${key}-`)}</strong>;
+    if (t.type === "link") {
+      const external = !t.href.startsWith("mailto:");
+      return (
+        <a
+          key={key}
+          href={t.href}
+          {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+          className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:decoration-accent"
+        >
+          {t.text}
+        </a>
+      );
+    }
+    return t.text;
+  });
+}
+
 function renderInline(text: string): ReactNode[] {
-  // **pogrubienie** → <strong>; reszta jako zwykły tekst.
-  const parts = text.split(/\*\*(.+?)\*\*/g);
-  return parts.map((part, i) =>
-    i % 2 === 1 ? <strong key={i}>{part}</strong> : part,
-  );
+  return renderTokens(tokenizeInline(text));
 }
 
 export function MessageText({ text }: { text: string }) {
@@ -56,7 +75,7 @@ export function MessageText({ text }: { text: string }) {
       {blocks.map((block, i) => {
         if (block.kind === "ul") {
           return (
-            <ul key={i} className="list-disc space-y-1 pl-5">
+            <ul key={i} className="list-disc space-y-1.5 pl-5 marker:text-accent">
               {block.items.map((item, j) => (
                 <li key={j}>{renderInline(item)}</li>
               ))}
@@ -65,7 +84,7 @@ export function MessageText({ text }: { text: string }) {
         }
         if (block.kind === "ol") {
           return (
-            <ol key={i} className="list-decimal space-y-1 pl-5">
+            <ol key={i} className="list-decimal space-y-1.5 pl-5 marker:text-accent">
               {block.items.map((item, j) => (
                 <li key={j}>{renderInline(item)}</li>
               ))}

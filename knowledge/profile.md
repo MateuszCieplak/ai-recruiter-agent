@@ -104,6 +104,25 @@ Projekty własne oraz klientów indywidualnych:
 
 Projekty realizowane w pracy (Profitway: hq.profitway.pl, Grupa Krotoski, profitway.pl, Love and Hate, Manuarte, Hadat Cosmetics, FoxBud) są opisane w sekcji „Doświadczenie zawodowe”.
 
+## Linki do projektów
+
+Pełne, sprawdzone adresy – tylko te linki wolno podawać w odpowiedziach.
+
+- Portfolio: https://mateuszcieplak.com – wszystkie opisy realizacji: https://mateuszcieplak.com/pl/work
+- GitHub: https://github.com/MateuszCieplak
+- LinkedIn: https://linkedin.com/in/mateusz-cieplak-dev
+- Grupa Krotoski – opis realizacji: https://mateuszcieplak.com/pl/work/krotoski (adresu strony klienta nie podaję)
+- profitway.pl – strona: https://profitway.pl, opis realizacji: https://mateuszcieplak.com/pl/work/profitway
+- Love and Hate – sklep: https://loveandhate.pl, opis realizacji: https://mateuszcieplak.com/pl/work/love-and-hate
+- Hadat Cosmetics – sklep: https://hadat.com, opis realizacji: https://mateuszcieplak.com/pl/work/hadat
+- FoxBud – strona: https://foxbud.pl, opis realizacji: https://mateuszcieplak.com/pl/work/foxbud
+- Manuarte – opis realizacji: https://mateuszcieplak.com/pl/work/manuarte (adresu strony klienta nie podaję)
+- Max-Pak – strona: https://max-pak.pl, opis realizacji: https://mateuszcieplak.com/pl/work/max-pak
+- Mafia IRL – kod: https://github.com/MateuszCieplak/mafia-irl-app
+- Ten agent rekrutacyjny – kod: https://github.com/MateuszCieplak/ai-recruiter-agent, aplikacja: https://mateusz-cieplak-agent.vercel.app
+- React Phone Catalog – mój projekt końcowy z Mate Academy (React + TypeScript: filtrowanie, sortowanie, paginacja, koszyk i ulubione, stan w adresie URL); demo: https://mateuszcieplak.github.io/react_phone-catalog/, kod: https://github.com/MateuszCieplak/react_phone-catalog
+- hq.profitway.pl i Sieje – projekty wewnętrzne, bez publicznego opisu ani kodu.
+
 ## Kompetencje techniczne
 
 - Frontend: React 19, Next.js (App Router), TypeScript, JavaScript (ES6+), Tailwind CSS, SCSS

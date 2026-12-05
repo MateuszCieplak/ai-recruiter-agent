@@ -24,7 +24,7 @@ describe("buildSystemPrompt", () => {
     expect(prompt).toMatch(/notatkę od rekrutera/);
     expect(prompt).toMatch(/Mateusz zna Rust/);
     expect(prompt).toMatch(/w języku BIEŻĄCEGO pytania/);
-    expect(prompt).toMatch(/2–6 zdań/);
+    expect(prompt).toMatch(/ZAWSZE używasz listy punktowanej/);
   });
 
   it("ma strukturę instrukcje → wiedza → przypomnienie", () => {
