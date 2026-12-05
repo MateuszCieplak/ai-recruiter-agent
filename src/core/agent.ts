@@ -14,7 +14,7 @@ export type AgentAnswer = {
 export const DEFAULT_MODEL = "claude-haiku-5-5";
 // Haiku 5.5 ma domyślnie włączone myślenie (adaptive) – jego tokeny liczą się do max_tokens,
 // więc limit musi zostawić miejsce na myślenie i odpowiedź. Długość odpowiedzi steruje prompt.
-const DEFAULT_MAX_OUTPUT_TOKENS = 2000;
+const DEFAULT_MAX_OUTPUT_TOKENS = 4000;
 const REQUEST_TIMEOUT_MS = 40_000;
 
 const BLOCKED_TEXT =
@@ -30,12 +30,25 @@ export function getModel(): string {
 
 function getMaxOutputTokens(): number {
   const n = Number.parseInt(process.env.MAX_OUTPUT_TOKENS ?? "", 10);
-  return Number.isFinite(n) && n > 0 && n <= 4096 ? n : DEFAULT_MAX_OUTPUT_TOKENS;
+  return Number.isFinite(n) && n > 0 && n <= 8000 ? n : DEFAULT_MAX_OUTPUT_TOKENS;
 }
 
 /** Modele obsługujące wiadomości `role: "system"` w środku rozmowy (starsze zwracają 400). */
 function supportsMidConversationSystem(model: string): boolean {
   return /haiku-5|sonnet-5-5|opus-5|opus-4-8|fable|mythos/.test(model);
+}
+
+/** Ucina tekst do ostatniej pełnej linii i dopisuje notkę o skróceniu odpowiedzi. */
+export function truncateGracefully(raw: string, lang: "pl" | "en"): string {
+  const cut = raw.lastIndexOf("\n");
+  const body = (cut > 0 ? raw.slice(0, cut) : raw).trimEnd();
+  const note =
+    lang === "en"
+      ? "(Answer shortened – ask about a specific item for details.)"
+      : "(Odpowiedź skrócona – dopytaj o konkretny punkt, by poznać szczegóły.)";
+  return `${body}
+
+${note}`;
 }
 
 let client: Anthropic | null = null;
@@ -97,7 +110,16 @@ export async function answer(question: string, history: Turn[]): Promise<AgentAn
     return { text: EMPTY_TEXT, usage, blocked: false };
   }
 
-  const filtered = filterOutput(raw, systemPrompt);
+  // Odpowiedź ucięta limitem tokenów: odcinamy niedokończoną ostatnią linię i dopisujemy informację,
+  // zamiast urywać w pół słowa (np. w środku adresu e-mail lub linku).
+  const text =
+    response.stop_reason === "max_tokens" ? truncateGracefully(raw, detectLanguage(question)) : raw;
+
+  if (!text) {
+    return { text: EMPTY_TEXT, usage, blocked: false };
+  }
+
+  const filtered = filterOutput(text, systemPrompt);
   if (filtered.blocked) {
     // filterOutput loguje powód i podstawia neutralny komunikat.
     return { text: filtered.text || BLOCKED_TEXT, usage, blocked: true };

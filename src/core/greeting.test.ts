@@ -29,3 +29,12 @@ describe("finalizeAnswer", () => {
     expect(finalizeAnswer("W <knowledge> nie mam tej informacji.", "x", false)).toBe("W CV nie mam tej informacji.");
   });
 });
+
+describe("truncateGracefully", () => {
+  it("odcina niedokończoną linię i dodaje notkę w języku pytania", async () => {
+    const { truncateGracefully } = await import("./agent");
+    const out = truncateGracefully("- **A** – pełna linia\n- **B** – urwana w poł", "pl");
+    expect(out).toBe("- **A** – pełna linia\n\n(Odpowiedź skrócona – dopytaj o konkretny punkt, by poznać szczegóły.)");
+    expect(truncateGracefully("one line cut", "en")).toContain("(Answer shortened");
+  });
+});

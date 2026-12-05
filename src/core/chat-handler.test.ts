@@ -97,7 +97,7 @@ describe("handleChat", () => {
 
     const params = mockCreate.mock.calls[0][0];
     expect(params.model).toBe("claude-haiku-5-5");
-    expect(params.max_tokens).toBe(2000);
+    expect(params.max_tokens).toBe(4000);
     expect(params.tools).toBeUndefined();
     expect(params.stream).toBeUndefined();
     expect(params.system[0].cache_control).toEqual({ type: "ephemeral" });
