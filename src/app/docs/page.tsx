@@ -194,6 +194,31 @@ export default function DocsPage() {
           <Code>url</Code> i nagłówek <Code>Authorization</Code>.
         </p>
       </Section>
+
+      <Section id="chatgpt" title="ChatGPT: własny GPT z Action">
+        <p className="leading-relaxed text-ink-soft">
+          REST API ma publiczny opis OpenAPI 3.1:{" "}
+          <a href="/openapi.json" className="link">
+            {APP_URL}/openapi.json
+          </a>
+          . Dzięki niemu agenta można podpiąć jako „Action” we własnym GPT:
+        </p>
+        <ol className="flex list-decimal flex-col gap-1.5 pl-5 leading-relaxed text-ink-soft">
+          <li>
+            W ChatGPT: <em>Explore GPTs → Create → Configure → Create new action</em>.
+          </li>
+          <li>
+            <em>Import from URL</em> i wklej adres <Code>{APP_URL}/openapi.json</Code>.
+          </li>
+          <li>
+            <em>Authentication</em>: <Code>API Key</Code>, typ <Code>Bearer</Code>, wartość – Twój token.
+          </li>
+          <li>
+            W instrukcjach GPT napisz np.: „Na pytania o Mateusza Cieplaka odpowiadaj, wywołując akcję
+            askCandidate i przekazując jej odpowiedź”.
+          </li>
+        </ol>
+      </Section>
     </main>
     </>
   );
